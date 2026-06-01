@@ -18,9 +18,9 @@ I'm building foundational tools around programming languages, GPU compute, agent
 
 ## On-hold projects
 
-**[InputMan](https://github.com/yuechen-li-dev/inputman)** - C# library for input action maps + rebinds
-**[Margaret](https://github.com/yuechen-li-dev/margaret)** - Rust based ray tracer tracer
-**[Tominal Studio](https://github.com/yuechen-li-dev/TOMinaL-Studio)** - 2D wire harness design tool in TypeScript
+- **[InputMan](https://github.com/yuechen-li-dev/inputman)** - C# library for input action maps + rebinds
+- **[Margaret](https://github.com/yuechen-li-dev/margaret)** - Rust based ray tracer tracer
+- **[Tominal Studio](https://github.com/yuechen-li-dev/TOMinaL-Studio)** - 2D wire harness design tool in TypeScript
 
 ## Misc:
 
