@@ -2,6 +2,8 @@
 
 I'm building foundational tools around programming languages, GPU compute, agent orchestration, and CAD kernels for the LLM age.
 
+Most of my work explores how programming systems should change when humans, compilers, GPUs, and LLMs all become part of the same development loop.
+
 ## Primary Projects
 
 - **[Dominatus](https://github.com/yuechen-li-dev/Dominatus)** - Iterator-based C# behavioral runtime kernel for LLM orchestration, automation, and game/simulation engines.
